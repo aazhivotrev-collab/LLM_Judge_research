@@ -1,0 +1,61 @@
+source_index,question_id,question,gold_answer
+8,tc_133,What is the Japanese share index called?,Nikkei
+1244,qb_5715,Which Russian author died at Astapovo Railway Station in 1910 of pneumonia?,Leo Tolstoy
+1262,qb_6004,Which British monarch was the first Head of the Commonwealth?,King George VI
+1307,qb_6543,Which New York airport was re-named after late President John F Kennedy?,Idlewild Airport
+1320,qb_6644,Giallo is Italian for which colour?,Yellow
+1345,qb_6961,Which politician was born Goldie Mabovich?,Golda Meir
+2335,wh_794,Which European country switched to driving on the right in 1967?,SWEDEN
+1510,qb_8684,Which element has the atomic number 1?,Hydrogen
+1556,qb_9190,What is the first name of Irish singer Van Morrison?,George
+"1565,qb_9244,""In the 18th Century, Russia led a coalition that defeated which country in the Great Northern War?"",Sweden"
+1635,qb_9945,Who was elected US President in November 2012?,Barack Obama
+1652,qb_10132,In which country is the River Darling?,Australia
+1653,qb_10149,What colour is the liqueur Galliano?,Yellow
+1665,qb_10266,What Greek mythological horse sprang from the blood of Medusa?,Pegasus
+1675,dpql_51,Which amphibian did the ancients believe could live in fire?,Salamander
+1699,dpql_259,At which battle of 2 December 1805 did Napoleon defeat a combined Austrian-Russian army?,Battle of Austerlitz
+1701,dpql_277,Which title character was named Dolores Haze?,Lolita
+"1767,dpql_1067,""If New York City is the 'Big Apple', which US city is the 'Big Pineapple'?"",Honolulu"
+1768,dpql_1068,Which American resort is nicknamed 'Sin City'?,Las Vegas
+1769,dpql_1096,Which torture chamber was invented by George Orwell?,Room 101
+1787,dpql_1365,What was the name of the skunk in Bambi?,Flower
+"1809,dpql_1631,""At the Oscar ceremony in 2004, Sofia Coppola was up for 'Best Director' for which film?"",LOST IN TRANSLATION"
+1816,dpql_1669,Which is the only Semitic language that is an official language of the EU?,Maltese
+1891,dpql_2516,Where are the police called heddlu?,Wales
+1895,dpql_2554,What does the Islamic term Hadj signify?,Pilgrimage to Mecca
+2499,wh_2493,What type of beverage does a barista prepare and serve ?,COFFEE
+2993,bb_3733,Cosa Nostra refers to what organization?,The Mafia
+3046,bb_4319,A polygraph is more popularly called a?,Lie detector
+3288,bb_7188,Tallinn is the capital of which country?,Estonia
+3360,bb_7979,What film was the first sequel to win a Best Picture Oscar?,The Godfather Part II
+4302,qw_11099,With what is FIFA usually associated?,Football
+4395,qw_12439,The region of Catalonia is part of which country?,Spain
+4420,qw_12786,The Sinai Peninsula is part of which country?,Egypt
+4436,qw_13070,In 2008 government in Bhutan was changed from an absolute monarchy to what?,Constitutional monarchy
+4593,qw_15432,The actor John Wayne was known by what nickname?,The Duke
+4609,qw_15678,The Council of Trent in the 16th century was held between believers of what religious faith?,Christianity
+4720,jp_630,Who is Darth Vader's son?,Luke Skywalker
+4743,jp_791,What age came after the Bronze Age?,Iron Age
+4744,jp_838,In what city is Coney Island located?,New York City
+4814,jp_1502,Flanders is part of what country?,Belgium
+"4836,jp_1725,""In Greek legend, who opened a box containing all evil?"",Pandora"
+4844,jp_1807,On what island would you find the city of Palermo?,Sicily
+4845,jp_1808,Sinhala is the official language of which country?,Sri Lanka
+4872,jp_2062,What city celebrates the original Oktoberfest?,Munich
+4896,jp_2252,What city will host the 2016 Olympics?,Rio de Janeiro
+16643,odql_9128,Which singer had a 2008 number one hit with the song 'Take A Bow'?,RIHANNA
+16743,odql_10612,Shawn Carter is the real name of which 'rap' singer?,'JAY Z'
+16754,odql_10794,Near which Chinese city is the famous Terracotta Army to be found?,Xian
+16761,odql_10868,By what name is singer Stefani Joanne Angelina Germanotta (born March 28 1986) better known in the world of entertainment?,Lady Gaga
+16810,odql_11633,Which American songwriter wrote the music and lyrics for the musical 'Annie get Your Gun'?,IRVING BERLIN
+16812,odql_11657,The Ore Mountains form a border between Germany and which country?,CZECH REPUBLIC
+16816,odql_11725,Which island was home to Odysseus?,ITHACA
+17034,odql_14572,Who in 1928 piloted the first flight between Australia and New Zealand?,CHARLES KINGSFORD SMITH
+9519,qf_3546,Which Italian city is the setting for Romeo and Juliet?,Verona
+15013,sfq_13530,Esztergom was once the capital of which country?,Hungary
+17453,qf_1414,How many James Bond films did Pierce Brosnan do?,4
+17467,qf_1632,The Guinness Book of Records was first published in what year?,1955
+17510,qf_2261,Earth belongs to which galaxy?,Milky Way
+9516,qf_3499,What type of tree was Newton supposedly sitting under when he formulated his theory of gravity?,Apple
+17916,qg_4132,What state is known as the Sunflower State?,Kansas

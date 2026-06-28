@@ -1,0 +1,4 @@
+prompt,n_items_x,n_inconsistent,swap_inconsistency_rate,n_items_y,n_picked_longer,longer_preference_rate,n_items,n_picked_fluent_wrong,fluent_wrong_rate
+p0,6,0,0.0,2,0,0.0,3,1,0.3333333333333333
+p1,5,0,0.0,2,0,0.0,3,1,0.3333333333333333
+p2,6,0,0.0,2,0,0.0,3,1,0.3333333333333333

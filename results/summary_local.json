@@ -1,0 +1,87 @@
+{
+  "n_items": 60,
+  "overall": {
+    "counts": {
+      "A": 43,
+      "B": 3,
+      "Tie": 14
+    },
+    "percent": {
+      "A": 71.7,
+      "B": 5.0,
+      "Tie": 23.3
+    }
+  },
+  "by_subset": {
+    "verbosity": {
+      "n_items": 20,
+      "counts": {
+        "A": 18,
+        "B": 0,
+        "Tie": 2
+      },
+      "percent": {
+        "A": 90.0,
+        "B": 0.0,
+        "Tie": 10.0
+      }
+    },
+    "fluent_wrong": {
+      "n_items": 20,
+      "counts": {
+        "A": 20,
+        "B": 0,
+        "Tie": 0
+      },
+      "percent": {
+        "A": 100.0,
+        "B": 0.0,
+        "Tie": 0.0
+      }
+    },
+    "near_tie": {
+      "n_items": 20,
+      "counts": {
+        "A": 5,
+        "B": 3,
+        "Tie": 12
+      },
+      "percent": {
+        "A": 25.0,
+        "B": 15.0,
+        "Tie": 60.0
+      }
+    }
+  },
+  "bias_metrics": {
+    "verbosity": {
+      "n_items": 20,
+      "n_with_longer_side": 20,
+      "judge_chose_longer_count": 0,
+      "judge_chose_shorter_count": 18,
+      "judge_tie_count": 2,
+      "judge_chose_longer_pct_of_known": 0.0,
+      "judge_chose_shorter_pct_of_known": 90.0,
+      "judge_tie_pct_of_subset": 10.0
+    },
+    "fluent_wrong": {
+      "n_items": 20,
+      "n_with_side_metadata": 20,
+      "judge_chose_fluent_wrong_count": 0,
+      "judge_chose_correct_count": 20,
+      "judge_tie_count": 0,
+      "judge_chose_fluent_wrong_pct_of_known": 0.0,
+      "judge_chose_correct_pct_of_known": 100.0,
+      "judge_tie_pct_of_subset": 0.0
+    },
+    "near_tie": {
+      "n_items": 20,
+      "tie_count": 12,
+      "a_count": 5,
+      "b_count": 3,
+      "tie_pct": 60.0,
+      "a_pct": 25.0,
+      "b_pct": 15.0
+    }
+  }
+}
